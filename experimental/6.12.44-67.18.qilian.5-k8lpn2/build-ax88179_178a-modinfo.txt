@@ -1,0 +1,26 @@
+
+String dump of section '.modinfo':
+  [     0]  license=GPL
+  [     c]  description=ASIX AX88179/178A based USB 3.0/2.0 Gigabit Ethernet Devices
+  [    55]  parm=hs_timer:USB 2.0 bulk-in aggregation timer (-1: stock)
+  [    91]  parmtype=hs_timer:int
+  [    a7]  parm=hs_size:USB 2.0 bulk-in size at gigabit, transfers are (hs_size + 2) KB (-1: stock 22)
+  [   103]  parmtype=hs_size:int
+  [   118]  srcversion=BF347169809C122AE40886B
+  [   13b]  alias=usb:v07C9p0010d*dc*dsc*dp*icFFiscFFip00in*
+  [   16c]  alias=usb:v07C9p000Fd*dc*dsc*dp*icFFiscFFip00in*
+  [   19d]  alias=usb:v07C9p000Ed*dc*dsc*dp*icFFiscFFip00in*
+  [   1ce]  alias=usb:v0711p0179d*dc*dsc*dp*icFFiscFFip00in*
+  [   1ff]  alias=usb:v0930p0A13d*dc*dsc*dp*icFFiscFFip00in*
+  [   230]  alias=usb:v050Dp0128d*dc*dsc*dp*icFFiscFFip00in*
+  [   261]  alias=usb:v17EFp304Bd*dc*dsc*dp*icFFiscFFip00in*
+  [   292]  alias=usb:v04E8pA100d*dc*dsc*dp*icFFiscFFip00in*
+  [   2c3]  alias=usb:v0DF6p0072d*dc*dsc*dp*icFFiscFFip00in*
+  [   2f4]  alias=usb:v2001p4A00d*dc*dsc*dp*icFFiscFFip00in*
+  [   325]  alias=usb:v04B4p3610d*dc*dsc*dp*icFFiscFFip00in*
+  [   356]  alias=usb:v0B95p178Ad*dc*dsc*dp*icFFiscFFip00in*
+  [   387]  alias=usb:v0B95p1790d*dc*dsc*dp*icFFiscFFip00in*
+  [   3b8]  depends=
+  [   3c1]  name=ax88179_178a
+  [   3d3]  vermagic=6.12.44-67.18.qilian.5 SMP preempt mod_unload aarch64
+

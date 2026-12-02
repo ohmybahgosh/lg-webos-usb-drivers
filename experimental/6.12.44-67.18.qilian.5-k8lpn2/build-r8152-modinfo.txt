@@ -1,0 +1,45 @@
+
+String dump of section '.modinfo':
+  [     0]  version=v1.12.13
+  [    11]  license=GPL
+  [    1d]  description=Realtek RTL8152/RTL8153 Based USB Ethernet Adapters
+  [    5d]  author=Realtek linux nic maintainers <nic_swsd@realtek.com>
+  [    99]  firmware=rtl_nic/rtl8156b-2.fw
+  [    b8]  firmware=rtl_nic/rtl8156a-2.fw
+  [    d7]  firmware=rtl_nic/rtl8153c-1.fw
+  [    f6]  firmware=rtl_nic/rtl8153b-2.fw
+  [   115]  firmware=rtl_nic/rtl8153a-4.fw
+  [   134]  firmware=rtl_nic/rtl8153a-3.fw
+  [   153]  firmware=rtl_nic/rtl8153a-2.fw
+  [   172]  srcversion=148D3767F03AFAE920E579A
+  [   195]  alias=usb:v0B05p1976d*dc*dsc*dp*ic*isc*ip*in*
+  [   1c3]  alias=usb:v2001pB301d*dc*dsc*dp*ic*isc*ip*in*
+  [   1f1]  alias=usb:v2357p0601d*dc*dsc*dp*ic*isc*ip*in*
+  [   21f]  alias=usb:v0955p09FFd*dc*dsc*dp*ic*isc*ip*in*
+  [   24d]  alias=usb:v13B1p0041d*dc*dsc*dp*ic*isc*ip*in*
+  [   27b]  alias=usb:v17EFpA387d*dc*dsc*dp*ic*isc*ip*in*
+  [   2a9]  alias=usb:v17EFp721Ed*dc*dsc*dp*ic*isc*ip*in*
+  [   2d7]  alias=usb:v17EFp7214d*dc*dsc*dp*ic*isc*ip*in*
+  [   305]  alias=usb:v17EFp720Cd*dc*dsc*dp*ic*isc*ip*in*
+  [   333]  alias=usb:v17EFp7205d*dc*dsc*dp*ic*isc*ip*in*
+  [   361]  alias=usb:v17EFp3098d*dc*dsc*dp*ic*isc*ip*in*
+  [   38f]  alias=usb:v17EFp3082d*dc*dsc*dp*ic*isc*ip*in*
+  [   3bd]  alias=usb:v17EFp3069d*dc*dsc*dp*ic*isc*ip*in*
+  [   3eb]  alias=usb:v17EFp3062d*dc*dsc*dp*ic*isc*ip*in*
+  [   419]  alias=usb:v17EFp3054d*dc*dsc*dp*ic*isc*ip*in*
+  [   447]  alias=usb:v17EFp304Fd*dc*dsc*dp*ic*isc*ip*in*
+  [   475]  alias=usb:v04E8pA101d*dc*dsc*dp*ic*isc*ip*in*
+  [   4a3]  alias=usb:v045Ep0C5Ed*dc*dsc*dp*ic*isc*ip*in*
+  [   4d1]  alias=usb:v045Ep0927d*dc*dsc*dp*ic*isc*ip*in*
+  [   4ff]  alias=usb:v045Ep07C6d*dc*dsc*dp*ic*isc*ip*in*
+  [   52d]  alias=usb:v045Ep07ABd*dc*dsc*dp*ic*isc*ip*in*
+  [   55b]  alias=usb:v0BDAp8156d*dc*dsc*dp*ic*isc*ip*in*
+  [   589]  alias=usb:v0BDAp8155d*dc*dsc*dp*ic*isc*ip*in*
+  [   5b7]  alias=usb:v0BDAp8153d*dc*dsc*dp*ic*isc*ip*in*
+  [   5e5]  alias=usb:v0BDAp8152d*dc*dsc*dp*ic*isc*ip*in*
+  [   613]  alias=usb:v0BDAp8053d*dc*dsc*dp*ic*isc*ip*in*
+  [   641]  alias=usb:v0BDAp8050d*dc*dsc*dp*ic*isc*ip*in*
+  [   66f]  depends=
+  [   678]  name=r8152
+  [   683]  vermagic=6.12.44-67.18.qilian.5 SMP preempt mod_unload aarch64
+
