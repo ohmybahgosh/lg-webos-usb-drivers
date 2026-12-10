@@ -4,7 +4,7 @@ String dump of section '.modinfo':
   [    1d]  license=GPL
   [    29]  description=Realtek RTL8152/RTL8153 Based USB Ethernet Adapters
   [    69]  author=Realtek nic sw <nic_swsd@realtek.com>
-  [    96]  srcversion=FE3183B25B1FA6231184FE7
+  [    96]  srcversion=96397EF2448F0E219C6C9EB
   [    b9]  alias=usb:v0B05p1D91d*dc*dsc*dp*ic02isc0Dip00in*
   [    ea]  alias=usb:v0B05p1D91d*dc*dsc*dp*ic02isc06ip00in*
   [   11b]  alias=usb:v0B05p1D91d*dc*dsc*dp*icFFisc*ip*in*
