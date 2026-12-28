@@ -1,6 +1,6 @@
 # Drivers for kernel 5.4.96-115.28.1.27.mirima.2 on the K8Hp chip (experimental)
 
-**Not tested on a TV yet.**  `get-driver` doesn't offer them.  If your TV runs this kernel, please try one and report back: see [Testing one](https://github.com/ohmybahgosh/LG-USB-2-ETH0/blob/main/docs/driver-build.md#testing-one).
+**The `ax88179_178a` is confirmed working on a TV ([#93](https://github.com/ohmybahgosh/LG-USB-2-ETH0/issues/93)), so `get-driver` and Faster driver offer it; the `r8152_oot` still needs a tester.**  If your TV runs this kernel with a Realtek adapter, please try it and report back: see [Testing one](https://github.com/ohmybahgosh/LG-USB-2-ETH0/blob/main/docs/driver-build.md#testing-one).
 
 This kernel has only the older ASIX `asix` driver and `usbnet` built in: no Realtek driver, and no `ax88179_178a` for newer ASIX adapters.  So a Realtek RTL8153 or an ASIX AX88179 is seen but has no driver.  It loads drivers LG didn't sign, so these can run.
 
@@ -14,6 +14,7 @@ This kernel has only the older ASIX `asix` driver and `usbnet` built in: no Real
 
 - **Driver:** the kernel's own `ax88179_178a` driver (drivers/net/usb/ax88179_178a.c), which LG leaves out of this kernel, with Linux's 2022 RX fix ([`ax88179-rx-fixup.c`](../source/ax88179-rx-fixup.c)), so it doesn't count RX errors and drops that aren't real, and smaller receive transfers on USB 2.0 ([`ax88179-usb2.py`](../source/ax88179-usb2.py)), for faster downloads on a TV's USB 2.0 port
 - **Adapters:** ASIX AX88179 and AX88178A (TP-Link UE306 and the like)
+- **Confirmed working** on an OLED-A65 (webOS 22) with an ASIX AX88179 adapter: it loaded, came up as `eth0` at 1000 Mbit/s, got an address and pings ([#93](https://github.com/ohmybahgosh/LG-USB-2-ETH0/issues/93)).
 - **SHA-256:** `4e59b942047b3b899764fcb1c40084177cc143dab629fc63d1a7a7db8056f260`
 - **Checks:** `vermagic=5.4.96-115.28.1.27.mirima.2 SMP preempt mod_unload aarch64`, the kernel has MODVERSIONS and module signing off, and all 48 symbols it imports are exported by the sibling K8Hp kernel's image.  USB struct offsets: not checked (no image for this exact build), so it needs a tester.
 
