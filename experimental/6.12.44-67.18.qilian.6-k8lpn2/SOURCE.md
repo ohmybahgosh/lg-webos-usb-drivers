@@ -1,6 +1,6 @@
 # Drivers for kernel 6.12.44-67.18.qilian.6 on the K8LpN2 chip (experimental)
 
-**Not tested on a TV yet.**  `get-driver` doesn't offer them.  If your TV runs this kernel, please try one and report back: see [Testing one](https://github.com/ohmybahgosh/LG-USB-2-ETH0/blob/main/docs/driver-build.md#testing-one).
+**The `ax88179_178a` is confirmed working on a TV ([#90](https://github.com/ohmybahgosh/LG-USB-2-ETH0/issues/90)), so `get-driver` and Faster driver offer it; the `r8152_oot` still needs a tester.**  If your TV runs this kernel with a Realtek adapter, please try it and report back: see [Testing one](https://github.com/ohmybahgosh/LG-USB-2-ETH0/blob/main/docs/driver-build.md#testing-one).
 
 This kernel has only the older ASIX `asix` driver and `usbnet` built in: no Realtek driver, no AX88179.  It loads drivers LG didn't sign, so these can run.
 
@@ -14,6 +14,7 @@ This kernel has only the older ASIX `asix` driver and `usbnet` built in: no Real
 
 - **Driver:** the kernel's own `ax88179_178a` driver (drivers/net/usb/ax88179_178a.c), which LG leaves out of this kernel, with Linux's 2022 RX fix ([`ax88179-rx-fixup.c`](../source/ax88179-rx-fixup.c)), so it doesn't count RX errors and drops that aren't real, and smaller receive transfers on USB 2.0 ([`ax88179-usb2.py`](../source/ax88179-usb2.py)), for faster downloads on a TV's USB 2.0 port
 - **Adapters:** ASIX AX88179 and AX88178A (TP-Link UE306 and the like)
+- **Confirmed working** on a 75QNED80TUC (webOS 26) with a TP-Link UE306: it came up as `eth0` at 1000 Mbit/s, 292 Mbit/s down, 276 up, 6 ms ([#90](https://github.com/ohmybahgosh/LG-USB-2-ETH0/issues/90)).  The newer AX88179B defaults to its CDC-NCM configuration, so LG-USB-2-ETH0 flips it to configuration 1 so the vendor driver can bind.
 - **SHA-256:** `1b292a997752680a134bf4f192175b558e8e5cac5d20e9f180bf06ff9a654e97`
 - **Checks:** `vermagic=6.12.44-67.18.qilian.6 SMP preempt mod_unload aarch64`, the kernel has MODVERSIONS and module signing off, and all 57 symbols it imports are exported by the TV's kernel (5 of them found as merged strings in the image and exported in the source).  USB struct offsets: not checked (this image has no symbol table to compare with), so it needs a tester.
 
