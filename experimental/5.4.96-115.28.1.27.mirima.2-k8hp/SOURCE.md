@@ -1,6 +1,6 @@
 # Drivers for kernel 5.4.96-115.28.1.27.mirima.2 on the K8Hp chip (experimental)
 
-**The `ax88179_178a` is confirmed working on a TV ([#93](https://github.com/ohmybahgosh/LG-USB-2-ETH0/issues/93)), so `get-driver` and Faster driver offer it; the `r8152_oot` still needs a tester.**  If your TV runs this kernel with a Realtek adapter, please try it and report back: see [Testing one](https://github.com/ohmybahgosh/LG-USB-2-ETH0/blob/main/docs/driver-build.md#testing-one).
+**Both drivers are confirmed working on a TV (the `ax88179_178a` in [#93](https://github.com/ohmybahgosh/LG-USB-2-ETH0/issues/93), the `r8152_oot` in [#94](https://github.com/ohmybahgosh/LG-USB-2-ETH0/issues/94)), so `get-driver` and Faster driver offer them.**
 
 This kernel has only the older ASIX `asix` driver and `usbnet` built in: no Realtek driver, and no `ax88179_178a` for newer ASIX adapters.  So a Realtek RTL8153 or an ASIX AX88179 is seen but has no driver.  It loads drivers LG didn't sign, so these can run.
 
@@ -22,6 +22,7 @@ This kernel has only the older ASIX `asix` driver and `usbnet` built in: no Real
 
 - **Driver:** Realtek's r8152 v2.22.1 as DonZoomik patched it, renamed `r8152_oot`.  The same source as [`drivers/5.4.268-329.ptl4tv.5/source`](../../drivers/5.4.268-329.ptl4tv.5/source)
 - **Adapters:** Realtek RTL8152, RTL8153 and RTL8156
+- **Confirmed working** on an OLED-A65 (webOS 22) with a Realtek RTL8153 adapter: it loaded, came up as `eth0` at 1000 Mbit/s, got an address and pings ([#94](https://github.com/ohmybahgosh/LG-USB-2-ETH0/issues/94)).
 - **SHA-256:** `0305a62fe89c64eda2e28c056c76cd16f8254003ae50836b7fd3f13eaaf50fb5`
 - **Checks:** `vermagic=5.4.96-115.28.1.27.mirima.2 SMP preempt mod_unload aarch64`, the kernel has MODVERSIONS and module signing off, and all 127 symbols it imports are exported by the sibling K8Hp kernel's image.  USB struct offsets: not checked (no image for this exact build), so it needs a tester.
 
